@@ -1,0 +1,6 @@
+{
+  "name": "Ember Duel — Tactical RPS Card Battle",
+  "description": "A crisp 2D single-player Rock Paper Scissors card battle game with 10-card finite decks, Wildcard transformations, and an adaptive AI opponent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #0d0c0b;
+    color: #faf7f2;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* DUBDUB Orange, Red & Black tactile 2D board background */
+.board-grid-bg {
+  background-color: #0d0c0b;
+  background-image: radial-gradient(rgba(249, 115, 22, 0.16) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+/* 2D Crisp Card & Panel Elevation on Dark Surface */
+.tile-shadow {
+  box-shadow: 0 4px 0 #000000;
+}
+
+.tile-shadow-sm {
+  box-shadow: 0 2px 0 #000000;
+}
+
+.tile-shadow-lg {
+  box-shadow: 0 6px 0 #000000;
+}
+
+.tile-shadow-orange {
+  box-shadow: 0 4px 0 #c2410c;
+}
+
+.tile-shadow-red {
+  box-shadow: 0 4px 0 #991b1b;
+}
+
+/* Perspective helper for card flip */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
